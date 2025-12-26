@@ -8,7 +8,7 @@ Tired of copying `GodotUtils.dll` and `GodotUtils.xml` after build? Use post bui
     <!-- Enables local-only post-build copy -->
     <EnableGodotUtilsPostBuild>true</EnableGodotUtilsPostBuild>
 
-    <!-- Sibling Godot projects -->
+    <!-- Sibling Godot projects (parent folder) -->
     <GodotProjectsRoot>$(MSBuildThisFileDirectory)..</GodotProjectsRoot>
 
     <GodotProject1>$(GodotProjectsRoot)\Space-Game-v6</GodotProject1>
